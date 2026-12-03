@@ -1,2 +1,2 @@
 # 037
-A naive approach to super-easiness (Teo B and Claude F)
+The super-easy Weingarten formula (Teo B and Claude F)
