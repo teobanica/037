@@ -1,0 +1,28 @@
+{
+  "title": "The super-easy Weingarten formula",
+  "description": "<p>The Weingarten formula computes the Haar integrals over a compact quantum group in terms of the Gram matrix of a basis of fixed vectors. For the easy quantum groups this formula is very explicit, based on Kronecker symbols. For the symplectic groups, which can be thought of as being super-easy, a similar formula, featuring super-space signs, holds too. We discuss here a minimal unification of these formulae, covering as well the twists, based on Kronecker symbols with 2 signs q, &epsilon; = &plusmn;1, which count the crossings between different indices, and between all indices. We then illustrate the super-easy Weingarten calculus with a number of standard applications, and discuss a number of technical algebraic aspects as well.</p><p>This record contains the paper, and the Python programs used for checking the results.</p>",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "creators": [
+    {
+      "name": "Banica, Teodor",
+      "affiliation": "CY Cergy Paris Université",
+      "orcid": "0000-0003-4680-0364"
+    },
+    {
+      "name": "Claude F"
+    }
+  ],
+  "keywords": [
+    "Weingarten formula",
+    "easy quantum group",
+    "super-easy quantum group",
+    "symplectic group",
+    "Schur-Weyl twist",
+    "Gram determinant",
+    "category of partitions",
+    "compact quantum group",
+    "wreath product",
+    "compound Poisson law"
+  ]
+}
